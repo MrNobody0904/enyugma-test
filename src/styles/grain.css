@@ -1,0 +1,131 @@
+/* Static tiled paper grain (6-10% multiply blend, zero animation on mobile/desktop) */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.08;
+  mix-blend-mode: multiply;
+  background-repeat: repeat;
+  background-size: 160px 160px;
+  background-image: url('/assets/grain.webp');
+}
+
+/* Printed paper texture on cream sections */
+.paper-surface {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  background-image:
+    radial-gradient(rgba(37, 33, 31, 0.055) 1px, transparent 0),
+    radial-gradient(rgba(143, 21, 20, 0.035) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position:
+    0 0,
+    12px 12px;
+}
+
+/* Halftone dot utility (screen-print ink dots) */
+.halftone-dots {
+  background-image: radial-gradient(rgba(143, 21, 20, 0.22) 1.5px, transparent 1.5px);
+  background-size: 10px 10px;
+}
+
+.halftone-dots-light {
+  background-image: radial-gradient(rgba(241, 223, 192, 0.16) 1.5px, transparent 1.5px);
+  background-size: 10px 10px;
+}
+
+/* Duotone treatment (red, charcoal, cream) through CSS blend modes */
+.duotone-frame {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--red);
+}
+
+.duotone-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--cream);
+  mix-blend-mode: multiply;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.duotone-img {
+  filter: grayscale(100%) contrast(1.2);
+  mix-blend-mode: multiply;
+}
+
+/* Perforated ticket notches (sides) */
+.ticket-perforated {
+  position: relative;
+  clip-path: polygon(
+    0% 0%,
+    100% 0%,
+    100% calc(50% - 10px),
+    calc(100% - 10px) 50%,
+    100% calc(50% + 10px),
+    100% 100%,
+    0% 100%,
+    0% calc(50% + 10px),
+    10px 50%,
+    0% calc(50% - 10px)
+  );
+}
+
+/* Vintage folded poster crease lines (flat 1px ink/highlight cross-fold) */
+.poster-crease {
+  position: relative;
+}
+
+.poster-crease::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  pointer-events: none;
+  z-index: 2;
+  background-color: rgba(37, 33, 31, 0.14);
+  border-bottom: 1px solid rgba(241, 223, 192, 0.24);
+}
+
+.poster-crease::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  pointer-events: none;
+  z-index: 2;
+  background-color: rgba(37, 33, 31, 0.1);
+  border-right: 1px solid rgba(241, 223, 192, 0.18);
+}
+
+/* Torn / paper-cut edge accent */
+.paper-cut-top {
+  clip-path: polygon(
+    0% 10px,
+    4% 0%,
+    9% 9px,
+    15% 2px,
+    21% 10px,
+    27% 1px,
+    34% 8px,
+    41% 0%,
+    48% 9px,
+    55% 2px,
+    62% 10px,
+    69% 1px,
+    76% 8px,
+    83% 0%,
+    90% 9px,
+    96% 2px,
+    100% 10px,
+    100% 100%,
+    0% 100%
+  );
+}

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>ENYUGMA — Annual Techno-Cultural Fest | IIIT Bhagalpur</title>
+    <meta
+      name="description"
+      content="Official website of ENYUGMA, the annual techno-cultural festival of IIIT Bhagalpur. Technical, cultural, gaming, literary, fine arts events, workshops, and pro-shows."
+    />
+    <meta name="theme-color" content="#D92F24" />
+    <meta property="og:title" content="ENYUGMA — IIIT Bhagalpur Techno-Cultural Fest" />
+    <meta
+      property="og:description"
+      content="A vintage Indian festival poster brought to life for IIIT Bhagalpur's annual fest. Explore events, schedule, passes, and register for ENYUGMA."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/og-placeholder.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/intro/tex-sm.avif"
+      imagesrcset="/assets/intro/tex-sm.avif 720w, /assets/intro/tex.avif 1920w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+
+    <!-- Fonts: Non-blocking Google Fonts with display=swap + preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Yatra+One&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Yatra+One&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Yatra+One&display=swap"
+      />
+    </noscript>
+
+    <!-- TODO: Update startDate, endDate, and location with confirmed fest details -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Event",
+        "name": "ENYUGMA — Annual Techno-Cultural Festival of IIIT Bhagalpur",
+        "description": "Where Culture Meets Celebration. Annual techno-cultural fest of IIIT Bhagalpur featuring technical, cultural, gaming, literary, fine arts events, workshops, and pro-shows.",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": {
+          "@type": "Place",
+          "name": "IIIT Bhagalpur Campus",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Sabour",
+            "addressLocality": "Bhagalpur",
+            "addressRegion": "Bihar",
+            "postalCode": "813210",
+            "addressCountry": "IN"
+          }
+        },
+        "organizer": {
+          "@type": "Organization",
+          "name": "ENYUGMA Organizing Committee, IIIT Bhagalpur"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

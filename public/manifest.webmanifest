@@ -1,0 +1,16 @@
+{
+  "name": "ENYUGMA — IIIT Bhagalpur Techno-Cultural Fest",
+  "short_name": "ENYUGMA",
+  "description": "Official website of ENYUGMA, the annual techno-cultural festival of IIIT Bhagalpur. Where Culture Meets Celebration.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#D92F24",
+  "theme_color": "#D92F24",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

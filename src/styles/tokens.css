@@ -1,0 +1,223 @@
+:root {
+  --red: #d92f24;
+  --crimson: #8f1514;
+  --mustard: #f5cb20;
+  --gold: #f4b91e;
+  --cream: #f1dfc0;
+  --charcoal: #25211f;
+
+  --red-rgb: 217 47 36;
+  --crimson-rgb: 143 21 20;
+  --mustard-rgb: 245 203 32;
+  --gold-rgb: 244 185 30;
+  --cream-rgb: 241 223 192;
+  --charcoal-rgb: 37 33 31;
+
+  --shadow-poster: 6px 6px 0 var(--crimson);
+  --shadow-poster-charcoal: 6px 6px 0 var(--charcoal);
+  --shadow-poster-sm: 4px 4px 0 var(--crimson);
+  --border-ink: 3px solid var(--charcoal);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--red);
+  color: var(--charcoal);
+  font-family: 'Josefin Sans', 'Helvetica Neue', Arial, sans-serif;
+  scroll-behavior: auto;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--red);
+  color: var(--charcoal);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.intro-locked {
+  overflow: hidden;
+  height: 100vh;
+}
+
+/* Printed double outline focus style (WCAG AA visible focus) */
+:focus-visible {
+  outline: 3px solid var(--mustard);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px var(--charcoal);
+}
+
+/* Skip to content link */
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 16px;
+  z-index: 200;
+  background: var(--mustard);
+  color: var(--charcoal);
+  border: 3px solid var(--charcoal);
+  box-shadow: 4px 4px 0 var(--crimson);
+  padding: 10px 18px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+[data-reveal='section'] {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 750px;
+}
+
+section[id] {
+  scroll-margin-top: 6.5rem;
+}
+
+/* Section title hard offset shadow that grows on reveal */
+.section-title-ink {
+  --shadow-x: 5px;
+  --shadow-y: 5px;
+  text-shadow: var(--shadow-x) var(--shadow-y) 0 var(--crimson);
+}
+
+.section-title-ink-charcoal {
+  --shadow-x: 5px;
+  --shadow-y: 5px;
+  text-shadow: var(--shadow-x) var(--shadow-y) 0 var(--charcoal);
+}
+
+/* Hard printed card hover: shadow shift + ~1deg tilt + subtle yellow layer misregistration */
+.poster-card {
+  position: relative;
+  border: 3px solid var(--charcoal);
+  box-shadow: 6px 6px 0 var(--crimson);
+  border-radius: 2px;
+  transition:
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.poster-card:hover {
+  transform: translate(-2px, -2px) rotate(-0.85deg);
+  box-shadow: 9px 9px 0 var(--crimson);
+}
+
+.poster-card-charcoal {
+  position: relative;
+  border: 3px solid var(--charcoal);
+  box-shadow: 6px 6px 0 var(--charcoal);
+  border-radius: 2px;
+  transition:
+    transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.poster-card-charcoal:hover {
+  transform: translate(-2px, -2px) rotate(0.85deg);
+  box-shadow: 9px 9px 0 var(--charcoal);
+}
+
+/* Slight yellow print-plate misregistration overlay on hover */
+.misreg-layer {
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.poster-card:hover .misreg-layer,
+.poster-card-charcoal:hover .misreg-layer {
+  transform: translate(3px, -2px);
+}
+
+/* Double-rule printed frame */
+.double-frame {
+  border: 3px solid var(--charcoal);
+  outline: 2px solid var(--charcoal);
+  outline-offset: -8px;
+}
+
+/* Marquee animation (CSS transform only, paused on hover & reduced motion) */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes retro-spin-slow {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes retro-drift-x {
+  0%,
+  100% {
+    transform: translate3d(-2%, 0, 0);
+  }
+  50% {
+    transform: translate3d(2%, 0, 0);
+  }
+}
+
+@keyframes retro-bob {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-spin-slow {
+  animation: retro-spin-slow 54s linear infinite;
+}
+
+.animate-drift-x {
+  animation: retro-drift-x 18s ease-in-out infinite;
+}
+
+.animate-retro-bob {
+  animation: retro-bob 4.5s ease-in-out infinite;
+}
+
+.marquee-wrapper:hover .animate-marquee,
+.marquee-wrapper:focus-within .animate-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-spin-slow,
+  .animate-drift-x,
+  .animate-retro-bob {
+    animation: none;
+  }
+  .poster-card:hover,
+  .poster-card-charcoal:hover,
+  .poster-card:hover .misreg-layer,
+  .poster-card-charcoal:hover .misreg-layer {
+    transform: none;
+  }
+}

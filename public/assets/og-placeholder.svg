@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- TODO: Replace with production Open Graph poster raster (1200x630 WebP/PNG) -->
+  <rect width="1200" height="630" fill="#D92F24"/>
+  <rect x="24" y="24" width="1152" height="582" fill="none" stroke="#25211F" stroke-width="6"/>
+  <rect x="38" y="38" width="1124" height="554" fill="none" stroke="#F1DFC0" stroke-width="3"/>
+  <circle cx="600" cy="315" r="210" fill="none" stroke="#8F1514" stroke-width="4"/>
+  <circle cx="600" cy="315" r="150" fill="none" stroke="#8F1514" stroke-width="3"/>
+  <text x="600" y="295" text-anchor="middle" font-family="Georgia, serif" font-size="112" font-weight="bold" fill="#8F1514" dx="8" dy="8">ENYUGMA</text>
+  <text x="600" y="295" text-anchor="middle" font-family="Georgia, serif" font-size="112" font-weight="bold" fill="#F5CB20">ENYUGMA</text>
+  <text x="600" y="375" text-anchor="middle" font-family="sans-serif" font-size="28" letter-spacing="8" fill="#F1DFC0">WHERE CULTURE MEETS CELEBRATION</text>
+  <rect x="430" y="420" width="340" height="48" fill="#F5CB20" stroke="#25211F" stroke-width="3"/>
+  <text x="600" y="452" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" letter-spacing="4" fill="#25211F">IIIT BHAGALPUR · TECHNO-CULTURAL FEST</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-64 -64 128 128">
+  <rect x="-64" y="-64" width="128" height="128" fill="#D92F24"/>
+  <circle cx="0" cy="0" r="52" fill="none" stroke="#F5CB20" stroke-width="4"/>
+  <circle cx="0" cy="0" r="36" fill="none" stroke="#F1DFC0" stroke-width="2.5"/>
+  <circle cx="0" cy="0" r="18" fill="none" stroke="#F5CB20" stroke-width="3"/>
+  <g fill="none" stroke="#F5CB20" stroke-width="2.5">
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18"/>
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18" transform="rotate(45)"/>
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18" transform="rotate(90)"/>
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18" transform="rotate(135)"/>
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18" transform="rotate(180)"/>
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18" transform="rotate(225)"/>
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18" transform="rotate(270)"/>
+    <path d="M0,-18 C8,-28 5,-40 0,-48 C-5,-40 -8,-28 0,-18" transform="rotate(315)"/>
+  </g>
+  <circle cx="0" cy="0" r="6" fill="#F1DFC0"/>
+</svg>
